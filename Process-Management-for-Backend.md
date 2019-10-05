@@ -1,5 +1,3 @@
-# Survey Backend 
-
 ## Process Management for backend 
 
 ## Start Process
@@ -17,14 +15,18 @@ PORT=8082 pm2 start 'bin/www/server.js' --name survey-backend --instances 8
 6. `survey-backed` is name of an application,
 7. `--instances` is number of processes to run
 
-## Restart a Process
+## Status Processes
 > After we had started the process, we can restart it by using `--name`
+```
+pm2 status survey-backend
+```
 
+## Restart Processes
 ```
 pm2 restart survey-backend
 ```
 
-## Remove a Process
+## Remove Processes
 ```
 pm2 delete survey-backend
 ```
