@@ -4,7 +4,7 @@
 > We use [pm2](http://pm2.keymetrics.io) to manage backend processes
 
 ```
-PORT=8080 pm2 start pm2 node_modules/react-scripts/scripts/start.js --name survay-app --instances 4 --name survey-app --instances 4
+PORT=8080 pm2 start pm2 node_modules/react-scripts/scripts/start.js --name survay-app --instances 4
 ```
 
 1. `PORT=8080` is to specify port to listen incoming request,
